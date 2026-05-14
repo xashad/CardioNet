@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+results/*.pth
+results/*.png
+results/*.json
+data/*.csv
+dataset/
+dataset.zip
