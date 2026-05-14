@@ -66,7 +66,7 @@ pip install -r requirements.txt
 ## Train the CNN
 
 ```bash
-python train.py --model cnn --epochs 30 --batch-size 128
+python train.py --model cnn --epochs 20 --batch-size 128
 ```
 
 Running `python train.py` without arguments performs a quick one-epoch CNN run; increase `--epochs` for stronger final results.
