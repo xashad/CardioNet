@@ -93,7 +93,7 @@ python train.py --model cnn --no-augment
 ## Train the MLP Baseline
 
 ```bash
-python train.py --model mlp --epochs 30 --batch-size 128
+python train.py --model mlp --epochs 20 --batch-size 128
 ```
 
 This saves the best MLP checkpoint to `results/best_mlp_model.pth`.
