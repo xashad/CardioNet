@@ -31,10 +31,11 @@ from src.models import build_model
 DEFAULT_MODEL_PATH = PROJECT_ROOT / "results" / "best_cnn_model.pth"
 DEFAULT_METRICS_PATH = PROJECT_ROOT / "results" / "metrics.json"
 DEFAULT_DATASET_CSV = PROJECT_ROOT / "data" / "MIT-BIH.csv"
+APP_TITLE = "CardioNet: Deep Learning Framework for ECG Arrhythmia Detection"
 
 
 st.set_page_config(
-    page_title="CardioNet",
+    page_title=APP_TITLE,
     page_icon="🫀",
     layout="wide",
 )
@@ -147,7 +148,7 @@ def plot_confusion_matrix(cm: list[list[int]], class_names: list[str]) -> plt.Fi
     return fig
 
 
-st.title("CardioNet: Deep Learning Framework for ECG Arrhythmia Detection")
+st.title(APP_TITLE)
 st.markdown(
     "Deep learning-based ECG heartbeat classification using a custom 1D CNN implemented in PyTorch."
 )
